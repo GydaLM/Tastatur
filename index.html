@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keyboard</title>
+    <style>
+        section{
+            font-family: cursive;
+            font-size: larger;
+            margin: 5%;
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .KeyboardDiv{
+            cursor: pointer;
+            max-width: fit-content;
+            margin: 2%;
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <p id="textID"></p>
+    </section>
+    <section>
+        <div class="KeyboardDiv" onclick="changeText(this)">A</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">B</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">C</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">D</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">E</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">F</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">G</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">H</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">I</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">J</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">K</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">L</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">M</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">N</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">O</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">P</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">Q</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">R</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">S</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">T</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">U</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">V</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">W</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">X</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">Y</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">Z</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">Æ</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">Ø</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">Å</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">,</div>
+        <div class="KeyboardDiv" onclick="changeText(this)">.</div>
+        <div class="KeyboardDiv" onclick="spaceButton(this)">SPACE</div>
+    </section>
+
+    <script>
+        const textSomEndres = document.getElementById('textID');
+        function changeText(divKey){
+            let pressedKey = divKey.innerHTML;
+            textSomEndres.innerHTML += pressedKey;
+        }
+        function spaceButton(spaceKey){
+            textSomEndres.innerHTML += " ";
+        }
+    </script>
+</body>
+</html>
